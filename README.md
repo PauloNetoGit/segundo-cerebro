@@ -1,5 +1,7 @@
-# segundo-cerebro
-Criação de um notebook segundo cérebro.
+# Guitarra
+Criação de um notebook segundo cérebro baseado em um professor de guitarra.
+
+<img width="1287" height="685" alt="Captura_de_tela_20261203_094810" src="https://github.com/user-attachments/assets/457c9fdf-a9b6-46ca-a942-1141fbb5a44f" />
 
 ## O tema e o objetivo, na frase que você escreveu no começo;
  - Domine os fundamentos da Guitarra. by: Daniel Bertamini".
